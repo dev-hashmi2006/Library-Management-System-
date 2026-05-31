@@ -1,0 +1,3 @@
+STUDENT,STU-101,Muhammad Salih,Muhammad Salih123,0.0
+STUDENT,STU-102,Ayesha Zareef,Ayesha Zareef123,650.0
+FACULTY,FAC-501,Sir Talha Ahmed,Sir Talha Ahmed123,0.0

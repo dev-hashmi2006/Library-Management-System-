@@ -1,0 +1,3 @@
+BOOK,RES-1,Advanced Object Oriented Architecture,McGraw-Hill,5,0,978-007,Shelf-A
+BOOK,RES-2,Programming Fundamentals Principles,Pearson,1,0,978-013,Shelf-A
+DIGITAL,RES-3,Distributed Cloud Architecture PDF,O-Reilly Open Press,10,0,15.5,http://cloud.library
